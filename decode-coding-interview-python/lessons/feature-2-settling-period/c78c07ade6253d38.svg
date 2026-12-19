@@ -1,0 +1,54 @@
+<svg height="270" version="1.1" viewBox="0 0 600 270" width="600" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="width: 100%; height: 100%; max-width: 600px">
+<desc>Created with Fabric.js 3.6.3</desc>
+<defs>
+</defs>
+<g style="" transform="matrix(1 0 0 1 309.68 171.97)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: normal; fill: rgb(0,0,0); white-space: pre; " x="-179.18" y="-47.41">This is the transaction array; we are provided with </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="-179.18" y="-26.43">four</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: normal; fill: rgb(0,0,0); white-space: pre; " x="-148.08" y="-26.43"> stocks of </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); white-space: pre; " x="-76.05" y="-26.43">APPLE </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); " x="-18.27" y="-26.43">represented by</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); white-space: pre; " x="88.47" y="-26.43"> A</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); " x="104.47" y="-26.43">,</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); white-space: pre; " x="108.91" y="-26.43"> two </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); white-space: pre; " x="-179.18" y="-5.46">stocks of </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="-111.6" y="-5.46">TESLA</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); white-space: pre; " x="-59.16" y="-5.46"> represented by </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); white-space: pre; " x="56.47" y="-5.46">T, </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); white-space: pre; " x="73.36" y="-5.46">and </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); white-space: pre; " x="104.5" y="-5.46">one </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); white-space: pre; " x="137.39" y="-5.46">stock </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); white-space: pre; " x="-179.18" y="15.51">of </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); white-space: pre; " x="-161.39" y="15.51">MICROSOFT </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: normal; fill: rgb(0,0,0); white-space: pre; " x="-60.95" y="15.51">represented by </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="50.23" y="15.51">M</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); " x="63.55" y="15.51">.</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: normal; fill: rgb(0,0,0); white-space: pre; " x="-179.18" y="57.46">Let’s assume that the value of  </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); white-space: pre; " x="42" y="57.46">settling_time </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); white-space: pre; " x="145.13" y="57.46"> is </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="165.58" y="57.46">2</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 299.66 60.34)">
+<g style="">
+<g transform="matrix(1.33 0 0 1.33 -120.05 -0.05)">
+<polygon points="-14.5,14.5 -14.5,-14.5 14.5,-14.5 14.5,14.5 -14.5,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -120.29 -0.31)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">A</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -80.05 -0.05)">
+<polygon points="-14.5,14.5 -14.5,-14.5 14.5,-14.5 14.5,14.5 -14.5,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -80.29 -0.31)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">A</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -40.05 -0.05)">
+<polygon points="-14.5,14.5 -14.5,-14.5 14.5,-14.5 14.5,14.5 -14.5,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -40.29 -0.31)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">A</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -0.05 -0.05)">
+<polygon points="-14.5,14.5 -14.5,-14.5 14.5,-14.5 14.5,14.5 -14.5,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -0.29 -0.31)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">T</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 39.95 -0.05)">
+<polygon points="-14.5,14.5 -14.5,-14.5 14.5,-14.5 14.5,14.5 -14.5,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 39.71 -0.31)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">T</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 79.95 -0.05)">
+<polygon points="-14.5,14.5 -14.5,-14.5 14.5,-14.5 14.5,14.5 -14.5,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 79.71 -0.31)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">M</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 119.95 -0.05)">
+<polygon points="-14.5,14.5 -14.5,-14.5 14.5,-14.5 14.5,14.5 -14.5,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 119.71 -0.31)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">A</tspan></text>
+</g>
+</g>
+</g>
+</svg>

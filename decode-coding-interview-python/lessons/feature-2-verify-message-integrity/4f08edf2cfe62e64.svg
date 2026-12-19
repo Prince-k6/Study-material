@@ -1,0 +1,36 @@
+<svg height="400" version="1.1" viewBox="0 0 600 400" width="600" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="width: 100%; height: 100%; max-width: 600px">
+<desc>Created with Fabric.js 3.6.6</desc>
+<defs>
+</defs>
+<g transform="matrix(1 0 0 1 128.67 200)">
+<g style="">
+<g transform="matrix(1.33 0 0 1.33 -47.94 0.03)">
+<polygon points="-17.6,14.5 -17.6,-14.5 17.6,-14.5 17.6,14.5 -17.6,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -47.92 -0.25)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-9.6" y="5.03">m1</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -0.02 0.03)">
+<polygon points="-17.6,14.5 -17.6,-14.5 17.6,-14.5 17.6,14.5 -17.6,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -0.01 -0.25)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-9.6" y="5.03">m2</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 47.9 0.03)">
+<polygon points="-17.6,14.5 -17.6,-14.5 17.6,-14.5 17.6,14.5 -17.6,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 47.91 -0.25)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-9.6" y="5.03">m3</tspan></text>
+</g>
+</g>
+</g>
+<g style="" transform="matrix(1 0 0 1 300 315.54)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: normal; fill: rgb(0,0,0); white-space: pre; " x="-187.22" y="5.03">Let </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="-160.54" y="5.03">m1</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: normal; fill: rgb(0,0,0); white-space: pre; " x="-137.41" y="5.03">, </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="-128.52" y="5.03">m2</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: normal; fill: rgb(0,0,0); white-space: pre; " x="-105.39" y="5.03"> and </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="-69.81" y="5.03">m3</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: normal; fill: rgb(0,0,0); white-space: pre; " x="-46.68" y="5.03"> be three consecutive messages.</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 257 200)">
+<image height="16" style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" width="76" x="-38" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iLTAuNSAtMC41IDc2IDE2Ij48Zz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgZD0iTSA3IDcgTCA2MC42MyA3IiBwb2ludGVyLWV2ZW50cz0ic3Ryb2tlIi8+PHBhdGggc3Ryb2tlPSIjMDAwIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gNjUuODggNyBMIDU4Ljg4IDEwLjUgTCA2MC42MyA3IEwgNTguODggMy41IFoiIHBvaW50ZXItZXZlbnRzPSJhbGwiLz48L2c+PC9zdmc+" y="-8"/>
+</g>
+<g transform="matrix(1 0 0 1 435 200)">
+<image height="121" style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" width="231" x="-115.5" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzEiIGhlaWdodD0iMTIxIiB2aWV3Qm94PSItMC41IC0wLjUgMjMxIDEyMSI+PGc+PHJlY3Qgd2lkdGg9IjIzMCIgaGVpZ2h0PSIxMjAiIGZpbGw9IiNlZjQ3NmYiIHN0cm9rZT0iIzAwMCIgcG9pbnRlci1ldmVudHM9ImFsbCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0wLjUgLTAuNSkiPjxzd2l0Y2g+PGZvcmVpZ25PYmplY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgcG9pbnRlci1ldmVudHM9Im5vbmUiIHJlcXVpcmVkRmVhdHVyZXM9Imh0dHA6Ly93d3cudzMub3JnL1RSL1NWRzExL2ZlYXR1cmUjRXh0ZW5zaWJpbGl0eSIgc3R5bGU9Im92ZXJmbG93OnZpc2libGU7dGV4dC1hbGlnbjpsZWZ0Ij48ZGl2IHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hodG1sIiBzdHlsZT0iZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOnVuc2FmZSBjZW50ZXI7anVzdGlmeS1jb250ZW50OnVuc2FmZSBjZW50ZXI7d2lkdGg6MjI4cHg7aGVpZ2h0OjFweDtwYWRkaW5nLXRvcDo2MHB4O21hcmdpbi1sZWZ0OjFweCI+PGRpdiBzdHlsZT0iYm94LXNpemluZzpib3JkZXItYm94O2ZvbnQtc2l6ZTowO3RleHQtYWxpZ246Y2VudGVyIj48ZGl2IHN0eWxlPSJkaXNwbGF5OmlubGluZS1ibG9jaztmb250LXNpemU6MTJweDtmb250LWZhbWlseTpIZWx2ZXRpY2E7Y29sb3I6IzAwMDtsaW5lLWhlaWdodDoxLjI7cG9pbnRlci1ldmVudHM6YWxsO3doaXRlLXNwYWNlOm5vcm1hbDt3b3JkLXdyYXA6bm9ybWFsIj48Zm9udCBzdHlsZT0iZm9udC1zaXplOjE2cHgiPjxiPklmIG0xICZndDsgbTIgfHwgbTIgJmd0OyBtM8KgPGJyLz50aGVuwqB0aGUgbWVzc2FnZXMgYXJlwqA8YnIvPm5vdCBzb3J0ZWQuPC9iPjwvZm9udD48L2Rpdj48L2Rpdj48L2Rpdj48L2ZvcmVpZ25PYmplY3Q+PHRleHQgeD0iMTE1IiB5PSI2NCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+W05vdCBzdXBwb3J0ZWQgYnkgdmlld2VyXTwvdGV4dD48L3N3aXRjaD48L2c+PC9nPjwvc3ZnPg==" y="-60.5"/>
+</g>
+</svg>

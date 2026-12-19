@@ -1,0 +1,14 @@
+<svg width="500" height="150" style="width: 500px; height: 150px;" class="mm-239llo-15" xmlns="http://www.w3.org/2000/svg"><style>.mm-239llo-15 { line-height: 1; }
+.mm-239llo-15 a { color: #0097e6; }
+.mm-239llo-15 a:hover { color: #00a8ff; }
+.mm-239llo-15-g &gt; path { fill: none; }
+.mm-239llo-15-g &gt; g &gt; circle { cursor: pointer; }
+.mm-239llo-15-fo &gt; div { display: inline-block; font: 300 16px/20px sans-serif; white-space: nowrap; }
+.mm-239llo-15-fo code { font-size: calc(1em - 2px); color: #555; background-color: #f0f0f0; border-radius: 2px; }
+.mm-239llo-15-fo :not(pre) &gt; code { padding: .2em .4em; }
+.mm-239llo-15-fo del { text-decoration: line-through; }
+.mm-239llo-15-fo em { font-style: italic; }
+.mm-239llo-15-fo strong { font-weight: bolder; }
+.mm-239llo-15-fo pre { margin: 0; padding: .2em .4em; }
+
+</style><g class="mm-239llo-15-g" transform="translate(-60.157743785850826,75) scale(0.9082217973231357)"><path d="M170,10C210,10,210,-27.5,250,-27.5" stroke="rgb(255, 127, 14)" stroke-width="2"/><path d="M170,10C210,10,210,-2.5,250,-2.5" stroke="rgb(44, 160, 44)" stroke-width="2"/><path d="M170,10C210,10,210,22.5,250,22.5" stroke="rgb(214, 39, 40)" stroke-width="2"/><path d="M170,10C210,10,210,47.5,250,47.5" stroke="rgb(148, 103, 189)" stroke-width="2"/><g transform="translate(250, 27.5)"><rect x="-1" y="19" width="192" height="2" fill="rgb(148, 103, 189)"/><foreignObject class="mm-239llo-15-fo" x="8" y="0" height="20" width="174" style="opacity: 1;"><div xmlns="http://www.w3.org/1999/xhtml">Failed requests statuses</div></foreignObject></g><g transform="translate(250, 2.5)"><rect x="-1" y="19" width="355" height="2" fill="rgb(214, 39, 40)"/><foreignObject class="mm-239llo-15-fo" x="8" y="0" height="20" width="337" style="opacity: 1;"><div xmlns="http://www.w3.org/1999/xhtml">The request-response format of each operation</div></foreignObject></g><g transform="translate(250, -22.5)"><rect x="-1" y="19" width="107" height="2" fill="rgb(44, 160, 44)"/><foreignObject class="mm-239llo-15-fo" x="8" y="0" height="20" width="89" style="opacity: 1;"><div xmlns="http://www.w3.org/1999/xhtml">Data entities</div></foreignObject></g><g transform="translate(250, -47.5)"><rect x="-1" y="19" width="227" height="2" fill="rgb(255, 127, 14)"/><foreignObject class="mm-239llo-15-fo" x="8" y="0" height="20" width="209" style="opacity: 1;"><div xmlns="http://www.w3.org/1999/xhtml">Base URL and API endpoints</div></foreignObject></g><g transform="translate(80,-10)"><rect x="-1" y="18" width="92" height="4" fill="rgb(31, 119, 180)"/><circle stroke-width="1.5" cx="90" cy="20" r="6" stroke="rgb(31, 119, 180)" fill="rgb(255, 255, 255)"/><foreignObject class="mm-239llo-15-fo" x="8" y="0" height="20" width="74" style="opacity: 1;"><div xmlns="http://www.w3.org/1999/xhtml">API model</div></foreignObject></g></g></svg>

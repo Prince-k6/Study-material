@@ -1,0 +1,88 @@
+<svg height="500" version="1.1" viewBox="0 0 600 500" width="600" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="width: 100%; height: 100%; max-width: 600px">
+<desc>Created with Fabric.js 3.6.6</desc>
+<defs>
+</defs>
+<g style="" transform="matrix(1.06 0 0 1.06 117.83 472.11)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-weight: bold; " x="-41.79" y="5.03">Main Stack</tspan></text>
+</g>
+<g style="" transform="matrix(1.06 0 0 1.06 419.01 472.11)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-weight: bold; " x="-39.13" y="5.03">Max Stack</tspan></text>
+</g>
+<g transform="matrix(1 0 0 0.68 300 80.88)">
+<image height="82" style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" width="12" x="-6" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSI4MiIgdmlld0JveD0iLTAuNSAtMC41IDEyIDgyIj48Zz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgc3Ryb2tlLXdpZHRoPSIyIiBkPSJNIC0zNCA0MSBMIDQ2IDQxIiBwb2ludGVyLWV2ZW50cz0iYWxsIiB0cmFuc2Zvcm09InJvdGF0ZSg5MCw2LDQxKSIvPjwvZz48L3N2Zz4=" y="-41"/>
+</g>
+<g transform="matrix(1 0 0 0.88 300 36.04)">
+<image height="41" style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" width="101" x="-50.5" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTAxIiBoZWlnaHQ9IjQxIiB2aWV3Qm94PSItMC41IC0wLjUgMTAxIDQxIj48Zz48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjZjc4YzZiIiBzdHJva2U9IiMwMDAiIHBvaW50ZXItZXZlbnRzPSJhbGwiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMC41IC0wLjUpIj48c3dpdGNoPjxmb3JlaWduT2JqZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHBvaW50ZXItZXZlbnRzPSJub25lIiByZXF1aXJlZEZlYXR1cmVzPSJodHRwOi8vd3d3LnczLm9yZy9UUi9TVkcxMS9mZWF0dXJlI0V4dGVuc2liaWxpdHkiIHN0eWxlPSJvdmVyZmxvdzp2aXNpYmxlO3RleHQtYWxpZ246bGVmdCI+PGRpdiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCIgc3R5bGU9ImRpc3BsYXk6ZmxleDthbGlnbi1pdGVtczp1bnNhZmUgY2VudGVyO2p1c3RpZnktY29udGVudDp1bnNhZmUgY2VudGVyO3dpZHRoOjk4cHg7aGVpZ2h0OjFweDtwYWRkaW5nLXRvcDoyMHB4O21hcmdpbi1sZWZ0OjFweCI+PGRpdiBzdHlsZT0iYm94LXNpemluZzpib3JkZXItYm94O2ZvbnQtc2l6ZTowO3RleHQtYWxpZ246Y2VudGVyIj48ZGl2IHN0eWxlPSJkaXNwbGF5OmlubGluZS1ibG9jaztmb250LXNpemU6MTJweDtmb250LWZhbWlseTpIZWx2ZXRpY2E7Y29sb3I6IzAwMDtsaW5lLWhlaWdodDoxLjI7cG9pbnRlci1ldmVudHM6YWxsO3doaXRlLXNwYWNlOm5vcm1hbDt3b3JkLXdyYXA6bm9ybWFsIj48Zm9udCBzaXplPSIxIj48c3BhbiBzdHlsZT0iZm9udC1zaXplOjIycHgiPnB1c2ggMjxici8+PC9zcGFuPjwvZm9udD48L2Rpdj48L2Rpdj48L2Rpdj48L2ZvcmVpZ25PYmplY3Q+PHRleHQgeD0iNTAiIHk9IjI0IiBmb250LWZhbWlseT0iSGVsdmV0aWNhIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5wdXNoIDIKPC90ZXh0Pjwvc3dpdGNoPjwvZz48L2c+PHN3aXRjaD48ZyByZXF1aXJlZEZlYXR1cmVzPSJodHRwOi8vd3d3LnczLm9yZy9UUi9TVkcxMS9mZWF0dXJlI0V4dGVuc2liaWxpdHkiLz48YSB4bGluazpocmVmPSJodHRwczovL2Rlc2suZHJhdy5pby9zdXBwb3J0L3NvbHV0aW9ucy9hcnRpY2xlcy8xNjAwMDA0MjQ4Nz9nZXRfb3B0aW1pc2VkPXRydWUiIHRhcmdldD0iX2JsYW5rIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLC01KSI+PHRleHQgeD0iNTAlIiB5PSIxMDAlIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5WaWV3ZXIgZG9lcyBub3Qgc3VwcG9ydCBmdWxsIFNWRyAxLjE8L3RleHQ+PC9hPjwvc3dpdGNoPjwvc3ZnPg==" y="-20.5"/>
+</g>
+<g transform="matrix(1 0 0 0.88 300 126.04)">
+<image height="41" style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" width="101" x="-50.5" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTAxIiBoZWlnaHQ9IjQxIiB2aWV3Qm94PSItMC41IC0wLjUgMTAxIDQxIj48Zz48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjZjc4YzZiIiBzdHJva2U9IiMwMDAiIHBvaW50ZXItZXZlbnRzPSJhbGwiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMC41IC0wLjUpIj48c3dpdGNoPjxmb3JlaWduT2JqZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHBvaW50ZXItZXZlbnRzPSJub25lIiByZXF1aXJlZEZlYXR1cmVzPSJodHRwOi8vd3d3LnczLm9yZy9UUi9TVkcxMS9mZWF0dXJlI0V4dGVuc2liaWxpdHkiIHN0eWxlPSJvdmVyZmxvdzp2aXNpYmxlO3RleHQtYWxpZ246bGVmdCI+PGRpdiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCIgc3R5bGU9ImRpc3BsYXk6ZmxleDthbGlnbi1pdGVtczp1bnNhZmUgY2VudGVyO2p1c3RpZnktY29udGVudDp1bnNhZmUgY2VudGVyO3dpZHRoOjk4cHg7aGVpZ2h0OjFweDtwYWRkaW5nLXRvcDoyMHB4O21hcmdpbi1sZWZ0OjFweCI+PGRpdiBzdHlsZT0iYm94LXNpemluZzpib3JkZXItYm94O2ZvbnQtc2l6ZTowO3RleHQtYWxpZ246Y2VudGVyIj48ZGl2IHN0eWxlPSJkaXNwbGF5OmlubGluZS1ibG9jaztmb250LXNpemU6MTJweDtmb250LWZhbWlseTpIZWx2ZXRpY2E7Y29sb3I6IzAwMDtsaW5lLWhlaWdodDoxLjI7cG9pbnRlci1ldmVudHM6YWxsO3doaXRlLXNwYWNlOm5vcm1hbDt3b3JkLXdyYXA6bm9ybWFsIj48Zm9udCBzaXplPSIxIj48c3BhbiBzdHlsZT0iZm9udC1zaXplOjIycHgiPjIgJmd0OyA1Pzwvc3Bhbj48L2ZvbnQ+PC9kaXY+PC9kaXY+PC9kaXY+PC9mb3JlaWduT2JqZWN0Pjx0ZXh0IHg9IjUwIiB5PSIyNCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MiAmZ3Q7IDU/PC90ZXh0Pjwvc3dpdGNoPjwvZz48L2c+PHN3aXRjaD48ZyByZXF1aXJlZEZlYXR1cmVzPSJodHRwOi8vd3d3LnczLm9yZy9UUi9TVkcxMS9mZWF0dXJlI0V4dGVuc2liaWxpdHkiLz48YSB4bGluazpocmVmPSJodHRwczovL2Rlc2suZHJhdy5pby9zdXBwb3J0L3NvbHV0aW9ucy9hcnRpY2xlcy8xNjAwMDA0MjQ4Nz9nZXRfb3B0aW1pc2VkPXRydWUiIHRhcmdldD0iX2JsYW5rIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLC01KSI+PHRleHQgeD0iNTAlIiB5PSIxMDAlIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5WaWV3ZXIgZG9lcyBub3Qgc3VwcG9ydCBmdWxsIFNWRyAxLjE8L3RleHQ+PC9hPjwvc3dpdGNoPjwvc3ZnPg==" y="-20.5"/>
+</g>
+<g transform="matrix(1 0 0 1 169 224.67)">
+<g style="">
+<g transform="matrix(1.33 0 0 1.33 -53.87 41.29)">
+<polygon points="-41,14.5 -41,-14.5 41,-14.5 41,14.5 -41,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -53.75 40.49)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">5</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -53.87 -0.05)">
+<polygon points="-41,14.5 -41,-14.5 41,-14.5 41,14.5 -41,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -53.75 -0.85)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">0</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -53.87 -41.38)">
+<polygon points="-41,14.5 -41,-14.5 41,-14.5 41,14.5 -41,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -53.75 -42.18)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">2</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 78.73 -41.38)">
+<polygon points="22.3,-14.5 -22.3,-14.5 -22.3,14.5 22.3,14.5 22.3,-14.5 " style="stroke: rgb(255,255,255); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 78.75 -41.65)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-14.4" y="5.03">top</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 31.66 -41.34)">
+<path d="M 92.1926 -77 C 101.2499 -77 110.2409 -77 117.9611 -77" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-105.08, 77)"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 7.59 -41.35)">
+<polygon points="5,3.5 -5,0 5,-3.5 5,3.5 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+</g>
+</g>
+<g transform="matrix(1 0 0 1 475 224.67)">
+<g style="">
+<g id="node_1642491097257" transform="matrix(1.33 0 0 1.33 -53.73 41.33)">
+<polygon points="-41,14.5 -41,-14.5 41,-14.5 41,14.5 -41,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node_1642491097257" style="" transform="matrix(1.33 0 0 1.33 -53.73 40.52)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">5</tspan></text>
+</g>
+<g id="node_1642491399666" transform="matrix(1.33 0 0 1.33 -53.73 0)">
+<polygon points="-41,14.5 -41,-14.5 41,-14.5 41,14.5 -41,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node_1642491399666" style="" transform="matrix(1.33 0 0 1.33 -53.73 -0.82)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">5</tspan></text>
+</g>
+<g id="node_1609947295334" transform="matrix(1.33 0 0 1.33 -53.73 -41.33)">
+<polygon points="-41,14.5 -41,-14.5 41,-14.5 41,14.5 -41,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node_1609947295334" style="" transform="matrix(1.33 0 0 1.33 -53.73 -42.15)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-4.8" y="5.03">5</tspan></text>
+</g>
+<g id="top_node" transform="matrix(1.33 0 0 1.33 78.8 -41.33)">
+<polygon points="22.3,-14.5 -22.3,-14.5 -22.3,14.5 22.3,14.5 22.3,-14.5 " style="stroke: rgb(255,255,255); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="top_node" style="" transform="matrix(1.33 0 0 1.33 78.8 -41.62)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-14.4" y="5.03">top</tspan></text>
+</g>
+<g id="edge1" transform="matrix(1.33 0 0 1.33 31.7 -41.33)">
+<path d="M 92.1926 -77 C 101.2499 -77 110.2409 -77 117.9611 -77" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-105.08, 77)"/>
+</g>
+<g id="edge1" transform="matrix(1.33 0 0 1.33 7.6 -41.33)">
+<polygon points="5,3.5 -5,0 5,-3.5 5,3.5 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+</g>
+</g>
+</svg>

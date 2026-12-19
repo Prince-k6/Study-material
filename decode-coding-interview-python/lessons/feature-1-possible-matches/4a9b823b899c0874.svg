@@ -1,0 +1,14 @@
+<svg height="280" version="1.1" viewBox="0 0 600 280" width="600" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="width: 100%; height: 100%; max-width: 600px">
+<desc>Created with Fabric.js 3.6.3</desc>
+<defs>
+</defs>
+<g style="" transform="matrix(1 0 0 1 117.45 87.8)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-size: 20px; font-weight: bold; fill: rgb(17,138,178); " x="-112.95" y="6.28">["a", "bb", "acd", "ace"]</tspan></text>
+</g>
+<g style="" transform="matrix(1 0 0 1 99.88 41.8)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-size: 20px; font-weight: bold; fill: rgb(17,138,178); " x="-38.38" y="6.28">"ab</tspan><tspan style="font-size: 20px; font-weight: bold; fill: rgb(239,71,111); " x="-5.56" y="6.28">c</tspan><tspan style="font-size: 20px; font-weight: bold; fill: rgb(17,138,178); " x="5.56" y="6.28">de"</tspan></text>
+</g>
+<g style="" transform="matrix(1 0 0 1 300 200)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-size: 22px; font-weight: bold; fill: rgb(239,71,111); white-space: pre; " x="-65.76" y="-36.35">'b':  ["b(b)"]</tspan><tspan style="font-size: 22px; font-weight: bold; fill: rgb(239,71,111); white-space: pre; " x="-65.76" y="-7.51">'d':  ["ac(d)"]</tspan><tspan style="font-size: 22px; font-weight: bold; fill: rgb(239,71,111); white-space: pre; " x="-65.76" y="21.33">'e':  ["ac(e)"]</tspan><tspan style="font-size: 22px; font-weight: bold; fill: rgb(239,71,111); " x="-65.76" y="50.17">None: ["a"]</tspan></text>
+</g>
+</svg>

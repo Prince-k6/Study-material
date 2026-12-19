@@ -1,0 +1,14 @@
+<svg height="400" version="1.1" viewBox="0 0 600 400" width="600" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="width: 100%; height: 100%; max-width: 600px">
+<desc>Created with Fabric.js 3.6.3</desc>
+<defs>
+</defs>
+<g style="" transform="matrix(1 0 0 1 180.46 112.2)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-family: 'verdana'; font-size: 28px; fill: rgb(239,71,111); " x="-76.92" y="8.8">(4</tspan><tspan style="font-family: 'verdana'; font-size: 28px; fill: rgb(7,59,76); white-space: pre; " x="-46.4" y="8.8"> </tspan><tspan style="font-family: 'verdana'; font-size: 28px; fill: rgb(239,71,111); " x="-36.56" y="8.8">- 3 + 2)</tspan></text>
+</g>
+<g style="" transform="matrix(1 0 0 1 205.72 308.95)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-family: 'verdana'; font-size: 28px; fill: rgb(6,214,160); " x="-64.2" y="8.8">5 - 4 = 1</tspan></text>
+</g>
+<g style="" transform="matrix(1 0 0 1 274.83 231.04)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="stroke-width: 1; font-family: 'verdana'; font-size: 18px; font-weight: normal; fill: rgb(7,59,76); white-space: pre; " x="-202.25" y="-17.94">This answer is INCORRECT! </tspan><tspan style="stroke-width: 1; font-family: 'verdana'; font-size: 18px; font-weight: normal; fill: rgb(7,59,76); white-space: pre; " x="-202.25" y="5.65">We evaluated the expression </tspan><tspan style="stroke-width: 1; font-family: 'verdana'; font-size: 18px; font-weight: normal; fill: rgb(7,59,76); " x="-202.25" y="29.25">in the wrong order! The answer should be 3.</tspan></text>
+</g>
+</svg>

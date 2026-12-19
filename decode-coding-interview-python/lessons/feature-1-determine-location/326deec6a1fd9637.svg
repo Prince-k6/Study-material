@@ -1,0 +1,111 @@
+<svg height="400" version="1.1" viewBox="0 0 600 400" width="600" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="width: 100%; height: 100%; max-width: 600px">
+<desc>Created with Fabric.js 3.6.3</desc>
+<defs>
+</defs>
+<g style="" transform="matrix(1 0 0 1 295.22 41.06)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-size: 24px; font-weight: bold; fill: rgb(7,59,76); " x="-89.72" y="7.54">Loss Value = 15</tspan></text>
+</g>
+<g style="" transform="matrix(1 0 0 1 300 360.79)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-size: 24px; font-weight: bold; fill: rgb(7,59,76); white-space: pre; " x="-50.71" y="-8.19">15 == 15 </tspan><tspan style="font-size: 24px; font-weight: bold; fill: rgb(7,59,76); " x="-71.34" y="23.27">Value Found</tspan></text>
+</g>
+<g transform="matrix(1.22 0 0 1.22 299.72 199.72)">
+<g style="">
+<g id="SvgjsRect2359" transform="matrix(1 0 0 1 -69.5 -69.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2360" style="" transform="matrix(1 0 0 1 -69.5 -67.77)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">1</tspan></text>
+</g>
+<g id="SvgjsRect2362" transform="matrix(1 0 0 1 -69.5 -26.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2363" style="" transform="matrix(1 0 0 1 -69.5 -24.77)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">2</tspan></text>
+</g>
+<g id="SvgjsRect2365" transform="matrix(1 0 0 1 -69.5 16.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2366" style="" transform="matrix(1 0 0 1 -69.5 18.23)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">3</tspan></text>
+</g>
+<g id="SvgjsRect2368" transform="matrix(1 0 0 1 -69.5 59.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2369" style="" transform="matrix(1 0 0 1 -69.5 61.23)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">4</tspan></text>
+</g>
+<g id="SvgjsRect2371" transform="matrix(1 0 0 1 -26.5 -69.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2372" style="" transform="matrix(1 0 0 1 -26.5 -67.77)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">5</tspan></text>
+</g>
+<g id="SvgjsRect2374" transform="matrix(1 0 0 1 -26.5 -26.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2375" style="" transform="matrix(1 0 0 1 -26.5 -24.77)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">6</tspan></text>
+</g>
+<g id="SvgjsRect2377" transform="matrix(1 0 0 1 -26.5 16.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2378" style="" transform="matrix(1 0 0 1 -26.5 18.23)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">7</tspan></text>
+</g>
+<g id="SvgjsRect2380" transform="matrix(1 0 0 1 -26.5 59.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2381" style="" transform="matrix(1 0 0 1 -26.5 61.23)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">8</tspan></text>
+</g>
+<g id="SvgjsRect2383" transform="matrix(1 0 0 1 16.5 -69.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2384" style="" transform="matrix(1 0 0 1 16.5 -67.77)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">9</tspan></text>
+</g>
+<g id="SvgjsRect2386" transform="matrix(1 0 0 1 16.5 -26.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2387" style="" transform="matrix(1 0 0 1 16.5 -24.77)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-12.71" y="6.28">10</tspan></text>
+</g>
+<g id="SvgjsRect2389" transform="matrix(1 0 0 1 16.5 16.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2390" style="" transform="matrix(1 0 0 1 16.5 18.23)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-12.71" y="6.28">11</tspan></text>
+</g>
+<g id="SvgjsRect2392" transform="matrix(1 0 0 1 16.5 59.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2393" style="" transform="matrix(1 0 0 1 16.5 61.23)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-12.71" y="6.28">12</tspan></text>
+</g>
+<g id="SvgjsRect2395" transform="matrix(1 0 0 1 59.5 -69.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2396" style="" transform="matrix(1 0 0 1 59.5 -67.77)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-12.71" y="6.28">13</tspan></text>
+</g>
+<g id="SvgjsRect2398" transform="matrix(1 0 0 1 59.5 -26.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2399" style="" transform="matrix(1 0 0 1 59.5 -24.77)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-12.71" y="6.28">14</tspan></text>
+</g>
+<g id="SvgjsRect2401" transform="matrix(1 0 0 1 59.5 16.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(239,71,111); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2402" style="" transform="matrix(1 0 0 1 59.5 18.23)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-12.71" y="6.28">15</tspan></text>
+</g>
+<g id="SvgjsRect2404" transform="matrix(1 0 0 1 59.5 59.5)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g id="SvgjsText2405" style="" transform="matrix(1 0 0 1 59.5 61.23)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-12.71" y="6.28">16</tspan></text>
+</g>
+</g>
+</g>
+</svg>

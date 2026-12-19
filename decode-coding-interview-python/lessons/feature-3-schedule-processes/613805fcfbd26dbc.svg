@@ -1,0 +1,87 @@
+<svg height="400" version="1.1" viewBox="0 0 600 400" width="600" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="width: 100%; height: 100%; max-width: 600px">
+<desc>Created with Fabric.js 3.6.3</desc>
+<defs>
+</defs>
+<g transform="matrix(1 0 0 1.15 300 200)">
+<g style="">
+<g id="node1" transform="matrix(1.33 0 0 1.33 0 -36)">
+<ellipse cx="0" cy="0" rx="27" ry="18" style="stroke: rgb(6,214,160); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node1" style="" transform="matrix(1.33 0 0 1.33 0 -36.25)">
+<text font-family="Times,serif" font-size="14" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-3.5" y="4.4">1</tspan></text>
+</g>
+<g id="node2" transform="matrix(1.33 0 0 1.33 120 -33.33)">
+<ellipse cx="0" cy="0" rx="27" ry="18" style="stroke: rgb(6,214,160); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node2" style="" transform="matrix(1.33 0 0 1.33 120 -33.58)">
+<text font-family="Times,serif" font-size="14" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-3.5" y="4.4">2</tspan></text>
+</g>
+<g id="edge1" transform="matrix(1.33 0 0 1.33 53.02 -34.82)">
+<path d="M 234.003 -71.3999 C 242.0277 -71.2216 250.9665 -71.023 259.5309 -70.8326" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-246.77, 71.12)"/>
+</g>
+<g id="edge1" transform="matrix(1.33 0 0 1.33 76.88 -34.44)">
+<polygon points="5.05,0.22 -4.85,-4.5 0.05,0.11 -4.95,0 -4.95,0 -4.95,0 0.05,0.11 -5.05,4.5 5.05,0.22 5.05,0.22 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node3" transform="matrix(1.33 0 0 1.33 240 0)">
+<ellipse cx="0" cy="0" rx="27" ry="18" style="stroke: rgb(6,214,160); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node3" style="" transform="matrix(1.33 0 0 1.33 240 -0.25)">
+<text font-family="Times,serif" font-size="14" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-3.5" y="4.4">3</tspan></text>
+</g>
+<g id="edge2" transform="matrix(1.33 0 0 1.33 173.59 -18.45)">
+<path d="M 322.07 -63.0361 C 331.4322 -60.4355 342.2367 -57.4342 352.3123 -54.6355" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-337.19, 58.84)"/>
+</g>
+<g id="edge2" transform="matrix(1.33 0 0 1.33 199.53 -12.8)">
+<polygon points="5.42,2.68 -3.01,-4.34 0.6,1.34 -4.22,0 -4.22,0 -4.22,0 0.6,1.34 -5.42,4.34 5.42,2.68 5.42,2.68 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node4" transform="matrix(1.33 0 0 1.33 -120 -25.33)">
+<ellipse cx="0" cy="0" rx="27" ry="18" style="stroke: rgb(6,214,160); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node4" style="" transform="matrix(1.33 0 0 1.33 -120 -25.58)">
+<text font-family="Times,serif" font-size="14" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-3.5" y="4.4">4</tspan></text>
+</g>
+<g id="edge3" transform="matrix(1.33 0 0 1.33 -66.63 -30.08)">
+<path d="M 144.003 -66.4003 C 152.1903 -67.128 161.3292 -67.9404 170.051 -68.7156" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-157.03, 67.56)"/>
+</g>
+<g id="edge3" transform="matrix(1.33 0 0 1.33 -42.88 -31.62)">
+<polygon points="5.18,-0.89 -5.18,-4.48 0.2,-0.44 -4.78,0 -4.78,0 -4.78,0 0.2,-0.44 -4.38,4.48 5.18,-0.89 5.18,-0.89 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node5" transform="matrix(1.33 0 0 1.33 0 36)">
+<ellipse cx="0" cy="0" rx="27" ry="18" style="stroke: rgb(6,214,160); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node5" style="" transform="matrix(1.33 0 0 1.33 0 35.75)">
+<text font-family="Times,serif" font-size="14" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-3.5" y="4.4">5</tspan></text>
+</g>
+<g id="edge4" transform="matrix(1.33 0 0 1.33 -65.9 2.32)">
+<path d="M 138.7865 -52.8647 C 150.0625 -47.1014 164.0163 -39.9694 176.3599 -33.6605" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-157.57, 43.26)"/>
+</g>
+<g id="edge4" transform="matrix(1.33 0 0 1.33 -36.08 15.58)">
+<polygon points="5.48,4.28 -1.38,-4.28 1.02,2 -3.43,-0.27 -3.43,-0.27 -3.43,-0.27 1.02,2 -5.48,3.73 5.48,4.28 5.48,4.28 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="edge7" transform="matrix(1.33 0 0 1.33 113.33 19)">
+<path d="M 233.5596 -21.9839 C 264.4897 -26.6235 315.7592 -34.3139 350.4363 -39.5154" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-292, 30.75)"/>
+</g>
+<g id="edge7" transform="matrix(1.33 0 0 1.33 197.79 7.25)">
+<polygon points="5.28,-1.48 -5.28,-4.45 0.33,-0.74 -4.61,0 -4.61,0 -4.61,0 0.33,-0.74 -3.94,4.45 5.28,-1.48 5.28,-1.48 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node6" transform="matrix(1.33 0 0 1.33 -240 5.33)">
+<ellipse cx="0" cy="0" rx="27" ry="18" style="stroke: rgb(6,214,160); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="node6" style="" transform="matrix(1.33 0 0 1.33 -240 5.09)">
+<text font-family="Times,serif" font-size="14" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-3.5" y="4.4">6</tspan></text>
+</g>
+<g id="edge5" transform="matrix(1.33 0 0 1.33 -186.41 -8.36)">
+<path d="M 52.5497 -47.5294 C 61.6523 -49.8556 72.0697 -52.5178 81.8371 -55.0139" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-67.19, 51.27)"/>
+</g>
+<g id="edge5" transform="matrix(1.33 0 0 1.33 -160.94 -13.41)">
+<polygon points="5.4,-2.48 -5.4,-4.36 0.56,-1.24 -4.29,0 -4.29,0 -4.29,0 0.56,-1.24 -3.17,4.36 5.4,-2.48 5.4,-2.48 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g id="edge6" transform="matrix(1.33 0 0 1.33 -126.87 19.79)">
+<path d="M 53.5596 -37.6063 C 84.4011 -33.6654 135.4655 -27.1405 170.1378 -22.7102" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-111.85, 30.16)"/>
+</g>
+<g id="edge6" transform="matrix(1.33 0 0 1.33 -42.55 29.77)">
+<polygon points="5.24,1.27 -4.1,-4.46 0.29,0.63 -4.67,0 -4.67,0 -4.67,0 0.29,0.63 -5.24,4.46 5.24,1.27 5.24,1.27 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+</g>
+</g>
+</svg>

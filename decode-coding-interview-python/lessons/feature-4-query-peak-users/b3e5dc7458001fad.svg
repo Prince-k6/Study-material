@@ -1,0 +1,148 @@
+<svg height="400" version="1.1" viewBox="0 0 600 400" width="600" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="width: 100%; height: 100%; max-width: 600px">
+<desc>Created with Fabric.js 3.6.6</desc>
+<defs>
+</defs>
+<g style="" transform="matrix(1 0 0 1 166.71 109.54)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="-38.21" y="5.03">Input Grid</tspan></text>
+</g>
+<g style="" transform="matrix(1 0 0 1 434.18 109.54)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="-42.68" y="5.03">Cache Grid</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 169 200)">
+<g style="">
+<g transform="matrix(1 0 0 1 -42 -42)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 -42 -40.28)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">1</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 -42 1)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 -42 2.72)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">4</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 -42 44)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 -42 45.72)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">7</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 1 -42)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(239,71,111); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 1 -40.28)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">2</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 1 1)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 1 2.72)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">5</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 1 44)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 1 45.72)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">8</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 44 -42)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 44 -40.28)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">3</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 44 1)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 44 2.72)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">6</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 44 44)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(239,71,111); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 44 45.72)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">9</tspan></text>
+</g>
+</g>
+</g>
+<g transform="matrix(1 0 0 1 433.5 200)">
+<g style="">
+<g transform="matrix(1 0 0 1 -63.5 -42)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 -63.5 -40.25)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">0</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 -63.5 1)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 -63.5 2.75)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">0</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 -63.5 44)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 -63.5 45.75)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">0</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 -20.5 -42)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(239,71,111); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 -20.5 -40.25)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">1</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 -20.5 1)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 -20.5 2.75)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">4</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 -20.5 44)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 -20.5 45.75)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">7</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 22.5 -42)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 22.5 -40.25)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">3</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 22.5 1)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 22.5 2.75)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">9</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 22.5 44)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 22.49 45.75)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-12.71" y="6.28">15</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 65.5 -42)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 65.5 -40.25)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-6.36" y="6.28">6</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 65.5 1)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 65.49 2.75)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-12.71" y="6.28">15</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 65.5 44)">
+<rect height="40" rx="3" ry="3" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;" width="40" x="-20" y="-20"/>
+</g>
+<g style="" transform="matrix(1 0 0 1 65.49 45.75)">
+<text font-family="Verdana" font-size="20" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-12.71" y="6.28">24</tspan></text>
+</g>
+</g>
+</g>
+<g style="" transform="matrix(1 0 0 1 327.36 343.51)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: normal; fill: rgb(0,0,0); " x="-221.86" y="-15.95">We iterate over the rows, starting from row1, 0 in this case,</tspan><tspan style="white-space: pre; " x="-221.86" y="5.03">till the </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="-175.62" y="5.03">row2</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: normal; fill: rgb(0,0,0); white-space: pre; " x="-138.27" y="5.03">, </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); white-space: pre; " x="-129.38" y="5.03">2. </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); white-space: pre; " x="-111.59" y="5.03">Here, </tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="-68.02" y="5.03">sum = sum + cache[0][3] - cache[0][1]</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; fill: rgb(0,0,0); " x="217.41" y="5.03">.</tspan><tspan style="stroke-width: 1; font-family: 'helvetica'; font-size: 16px; font-weight: bold; fill: rgb(0,0,0); " x="-221.86" y="26">sum = 0 + 6 - 1 = 5</tspan></text>
+</g>
+</svg>

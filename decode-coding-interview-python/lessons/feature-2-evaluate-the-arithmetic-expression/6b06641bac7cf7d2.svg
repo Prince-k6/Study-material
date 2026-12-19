@@ -1,0 +1,36 @@
+<svg height="400" version="1.1" viewBox="0 0 600 400" width="600" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="width: 100%; height: 100%; max-width: 600px">
+<desc>Created with Fabric.js 3.6.3</desc>
+<defs>
+</defs>
+<g style="" transform="matrix(1 0 0 1 180.46 112.2)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-family: 'verdana'; font-size: 28px; fill: rgb(239,71,111); " x="-76.92" y="8.8">(4</tspan><tspan style="font-family: 'verdana'; font-size: 28px; fill: rgb(7,59,76); white-space: pre; " x="-46.4" y="8.8"> </tspan><tspan style="font-family: 'verdana'; font-size: 28px; fill: rgb(239,71,111); " x="-36.56" y="8.8">- 3 + 2)</tspan></text>
+</g>
+<g style="" transform="matrix(1 0 0 1 205.72 308.95)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="font-family: 'verdana'; font-size: 28px; fill: rgb(6,214,160); " x="-64.2" y="8.8">5 - 4 = 1</tspan></text>
+</g>
+<g transform="matrix(1 0 0 1 474.67 333.9)">
+<g style="">
+<g transform="matrix(1.33 0 0 1.33 -53.87 -0.05)">
+<polygon points="-41,14.5 -41,-14.5 41,-14.5 41,14.5 -41,14.5 " style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -53.73 -0.85)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 78.73 -0.05)">
+<polygon points="22.3,-14.5 -22.3,-14.5 -22.3,14.5 22.3,14.5 22.3,-14.5 " style="stroke: rgb(255,255,255); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 78.75 -0.31)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-14.4" y="5.03">top</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 31.66 -0.01)">
+<path d="M 92.1926 -15 C 101.2499 -15 110.2409 -15 117.9611 -15" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-105.08, 15)"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 7.59 -0.01)">
+<polygon points="5,3.5 -5,0 5,-3.5 5,3.5 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+</g>
+</g>
+<g style="" transform="matrix(1 0 0 1 213.69 221.86)">
+<text font-family="helvetica" font-size="16" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan style="stroke-width: 1; font-family: 'verdana'; font-size: 18px; font-weight: normal; fill: rgb(7,59,76); white-space: pre; " x="-146.1" y="-29.74">After popping all the elements, </tspan><tspan style="stroke-width: 1; font-family: 'verdana'; font-size: 18px; font-weight: normal; fill: rgb(7,59,76); white-space: pre; " x="-146.1" y="-6.14">we get the expression " - 4". </tspan><tspan style="stroke-width: 1; font-family: 'verdana'; font-size: 18px; font-weight: normal; fill: rgb(7,59,76); white-space: pre; " x="-146.1" y="17.45">Combining it with the answer </tspan><tspan style="stroke-width: 1; font-family: 'verdana'; font-size: 18px; font-weight: normal; fill: rgb(7,59,76); " x="-146.1" y="41.05">of the last computation, we get:</tspan></text>
+</g>
+</svg>

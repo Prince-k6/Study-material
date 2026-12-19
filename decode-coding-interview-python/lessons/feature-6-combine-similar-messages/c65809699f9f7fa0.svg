@@ -1,0 +1,99 @@
+<svg height="400" version="1.1" viewBox="0 0 650 400" width="650" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="width: 100%; height: 100%; max-width: 650px">
+<desc>Created with Fabric.js 3.6.3</desc>
+<defs>
+</defs>
+<g transform="matrix(1 0 0 1 325 200)">
+<g style="">
+<g transform="matrix(1.33 0 0 1.33 -206.37 46.62)">
+<polygon points="-82.5,15 -82.5,-15 82.5,-15 82.5,15 -82.5,15 " style="stroke: rgb(0,0,0); stroke-width: 0.42; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -206.24 45.82)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-43.21" y="5.03">(2, 2, 1)</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 0.84 46.62)">
+<path d="M 210.0667 -1.9 C 210.0667 -1.9 265.5237 -1.9 265.5237 -1.9 C 270.0571 -1.9 274.5904 -6.4333 274.5904 -10.9667 C 274.5904 -10.9667 274.5904 -20.0333 274.5904 -20.0333 C 274.5904 -24.5667 270.0571 -29.1 265.5237 -29.1 C 265.5237 -29.1 210.0667 -29.1 210.0667 -29.1 C 205.5333 -29.1 201 -24.5667 201 -20.0333 C 201 -20.0333 201 -10.9667 201 -10.9667 C 201 -6.4333 205.5333 -1.9 210.0667 -1.9" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" transform=" translate(-237.8, 15.5)"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 0.87 46.35)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-28.8" y="5.03">"bdfg"</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -75.68 46.66)">
+<path d="M 165.1492 -15.5 C 175.6614 -15.5 186.0508 -15.5 195.5425 -15.5" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-180.35, 15.5)"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -51.81 46.66)">
+<polygon points="-2.5,-1.75 2.5,0 -2.5,1.75 -2.5,-1.75 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -206.37 -0.05)">
+<polygon points="-82.5,15 -82.5,-15 82.5,-15 82.5,15 -82.5,15 " style="stroke: rgb(0,0,0); stroke-width: 0.42; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -206.21 -0.85)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-33.61" y="5.03">(25, 2)</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 0.86 -0.05)">
+<path d="M 214.8659 -36.9 C 214.8659 -36.9 260.7245 -36.9 260.7245 -36.9 C 265.2579 -36.9 269.7912 -41.4333 269.7912 -45.9667 C 269.7912 -45.9667 269.7912 -55.0333 269.7912 -55.0333 C 269.7912 -59.5667 265.2579 -64.1 260.7245 -64.1 C 260.7245 -64.1 214.8659 -64.1 214.8659 -64.1 C 210.3325 -64.1 205.7992 -59.5667 205.7992 -55.0333 C 205.7992 -55.0333 205.7992 -45.9667 205.7992 -45.9667 C 205.7992 -41.4333 210.3325 -36.9 214.8659 -36.9" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" transform=" translate(-237.8, 50.5)"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 0.89 -0.31)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-24" y="5.03">"azb"</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -72.47 -0.01)">
+<path d="M 165.1492 -50.5 C 177.4745 -50.5 189.6311 -50.5 200.3698 -50.5" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-182.76, 50.5)"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -45.41 -0.01)">
+<polygon points="-2.5,-1.75 2.5,0 -2.5,1.75 -2.5,-1.75 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 140.58 -0.05)">
+<path d="M 319.6571 -36.9 C 319.6571 -36.9 365.5157 -36.9 365.5157 -36.9 C 370.0491 -36.9 374.5824 -41.4333 374.5824 -45.9667 C 374.5824 -45.9667 374.5824 -55.0333 374.5824 -55.0333 C 374.5824 -59.5667 370.0491 -64.1 365.5157 -64.1 C 365.5157 -64.1 319.6571 -64.1 319.6571 -64.1 C 315.1237 -64.1 310.5904 -59.5667 310.5904 -55.0333 C 310.5904 -55.0333 310.5904 -45.9667 310.5904 -45.9667 C 310.5904 -41.4333 315.1237 -36.9 319.6571 -36.9" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" transform=" translate(-342.59, 50.5)"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 140.61 -0.31)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-24" y="5.03">"bac"</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 65.29 0)">
+<path d="M 269.8054 -50.5 C 280.0697 -50.5 291.5704 -50.5 302.3454 -50.5" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 0.6; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-286.08, 50.5)"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 92.44 -0.01)">
+<polygon points="-4,-2.8 4,0 -4,2.8 -4,-2.8 " style="stroke: rgb(0,0,0); stroke-width: 0.6; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(64,64,64); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -206.37 -46.72)">
+<polygon points="-82.5,15 -82.5,-15 82.5,-15 82.5,15 -82.5,15 " style="stroke: rgb(0,0,0); stroke-width: 0.42; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,209,102); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 -206.19 -47.51)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-28.8" y="5.03">(1, 1)</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 0.86 -46.71)">
+<path d="M 214.8659 -71.9 C 214.8659 -71.9 260.7245 -71.9 260.7245 -71.9 C 265.2579 -71.9 269.7912 -76.4333 269.7912 -80.9667 C 269.7912 -80.9667 269.7912 -90.0333 269.7912 -90.0333 C 269.7912 -94.5667 265.2579 -99.1 260.7245 -99.1 C 260.7245 -99.1 214.8659 -99.1 214.8659 -99.1 C 210.3325 -99.1 205.7992 -94.5667 205.7992 -90.0333 C 205.7992 -90.0333 205.7992 -80.9667 205.7992 -80.9667 C 205.7992 -76.4333 210.3325 -71.9 214.8659 -71.9" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" transform=" translate(-237.8, 85.5)"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 0.89 -46.98)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-24" y="5.03">"lmn"</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -72.47 -46.66)">
+<path d="M 165.1492 -85.5 C 177.4745 -85.5 189.6311 -85.5 200.3698 -85.5" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-182.76, 85.5)"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 -45.41 -46.68)">
+<polygon points="-2.5,-1.75 2.5,0 -2.5,1.75 -2.5,-1.75 " style="stroke: rgb(0,0,0); stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 140.58 -46.71)">
+<path d="M 319.6571 -71.9 C 319.6571 -71.9 365.5157 -71.9 365.5157 -71.9 C 370.0491 -71.9 374.5824 -76.4333 374.5824 -80.9667 C 374.5824 -80.9667 374.5824 -90.0333 374.5824 -90.0333 C 374.5824 -94.5667 370.0491 -99.1 365.5157 -99.1 C 365.5157 -99.1 319.6571 -99.1 319.6571 -99.1 C 315.1237 -99.1 310.5904 -94.5667 310.5904 -90.0333 C 310.5904 -90.0333 310.5904 -80.9667 310.5904 -80.9667 C 310.5904 -76.4333 315.1237 -71.9 319.6571 -71.9" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" transform=" translate(-342.59, 85.5)"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 140.61 -46.98)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-24" y="5.03">"mno"</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 65.29 -46.67)">
+<path d="M 269.8054 -85.5 C 280.0697 -85.5 291.5704 -85.5 302.3454 -85.5" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 0.6; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-286.08, 85.5)"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 92.44 -46.68)">
+<polygon points="-4,-2.8 4,0 -4,2.8 -4,-2.8 " style="stroke: rgb(0,0,0); stroke-width: 0.6; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(64,64,64); fill-rule: nonzero; opacity: 1;"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 273.91 -46.71)">
+<path d="M 419.6491 -71.9 C 419.6491 -71.9 465.5077 -71.9 465.5077 -71.9 C 470.0411 -71.9 474.5744 -76.4333 474.5744 -80.9667 C 474.5744 -80.9667 474.5744 -90.0333 474.5744 -90.0333 C 474.5744 -94.5667 470.0411 -99.1 465.5077 -99.1 C 465.5077 -99.1 419.6491 -99.1 419.6491 -99.1 C 415.1157 -99.1 410.5824 -94.5667 410.5824 -90.0333 C 410.5824 -90.0333 410.5824 -80.9667 410.5824 -80.9667 C 410.5824 -76.4333 415.1157 -71.9 419.6491 -71.9" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 0.5; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(6,214,160); fill-rule: nonzero; opacity: 1;" transform=" translate(-442.58, 85.5)"/>
+</g>
+<g style="" transform="matrix(1.33 0 0 1.33 273.93 -46.98)">
+<text font-family="Courier,monospace" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1; white-space: pre;" xml:space="preserve"><tspan x="-24" y="5.03">"yza"</tspan></text>
+</g>
+<g transform="matrix(1.33 0 0 1.33 201.86 -46.67)">
+<path d="M 374.7749 -85.5 C 383.517 -85.5 393.0947 -85.5 402.2263 -85.5" stroke-linecap="round" style="stroke: rgb(0,0,0); stroke-width: 0.6; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-388.5, 85.5)"/>
+</g>
+<g transform="matrix(1.33 0 0 1.33 225.83 -46.68)">
+<polygon points="-4,-2.8 4,0 -4,2.8 -4,-2.8 " style="stroke: rgb(0,0,0); stroke-width: 0.6; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(64,64,64); fill-rule: nonzero; opacity: 1;"/>
+</g>
+</g>
+</g>
+</svg>

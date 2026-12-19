@@ -1,0 +1,125 @@
+<svg width="333pt" height="260pt" viewBox="0.00 0.00 333.00 260.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 256)">
+<title>g</title>
+<!-- x -->
+<g id="node1" class="node">
+<title>x</title>
+<ellipse fill="#ffd166" stroke="#000000" cx="82" cy="-162" rx="27" ry="18"/>
+<text text-anchor="middle" x="82" y="-157.8" font-family="Times,serif" font-size="14.00" fill="#000000">x</text>
+</g>
+<!-- v -->
+<g id="node8" class="node">
+<title>v</title>
+<ellipse fill="#ffd166" stroke="#000000" cx="27" cy="-90" rx="27" ry="18"/>
+<text text-anchor="middle" x="27" y="-85.8" font-family="Times,serif" font-size="14.00" fill="#000000">v</text>
+</g>
+<!-- x&#45;&gt;v -->
+<g id="edge4" class="edge">
+<title>x-&gt;v</title>
+<path fill="none" stroke="#000000" d="M69.5196,-145.6621C62.4876,-136.4564 53.5653,-124.7764 45.7117,-114.4953"/>
+<polygon fill="#000000" stroke="#000000" points="48.2828,-112.0953 39.431,-106.2733 42.72,-116.3446 48.2828,-112.0953"/>
+</g>
+<!-- a -->
+<g id="node9" class="node">
+<title>a</title>
+<ellipse fill="#ffd166" stroke="#000000" cx="46" cy="-18" rx="27" ry="18"/>
+<text text-anchor="middle" x="46" y="-13.8" font-family="Times,serif" font-size="14.00" fill="#000000">a</text>
+</g>
+<!-- x&#45;&gt;a -->
+<g id="edge6" class="edge">
+<title>x-&gt;a</title>
+<path fill="none" stroke="#000000" d="M78.7232,-143.9501C75.284,-125.6925 69.4828,-96.7149 63,-72 60.7307,-63.3486 57.9267,-54.0245 55.2548,-45.5991"/>
+<polygon fill="#000000" stroke="#000000" points="58.5161,-44.3091 52.106,-35.8733 51.8564,-46.4652 58.5161,-44.3091"/>
+</g>
+<!-- s -->
+<g id="node10" class="node">
+<title>s</title>
+<ellipse fill="#ffd166" stroke="#000000" cx="137" cy="-90" rx="27" ry="18"/>
+<text text-anchor="middle" x="137" y="-85.8" font-family="Times,serif" font-size="14.00" fill="#000000">s</text>
+</g>
+<!-- x&#45;&gt;s -->
+<g id="edge2" class="edge">
+<title>x-&gt;s</title>
+<path fill="none" stroke="#000000" d="M94.4804,-145.6621C101.5124,-136.4564 110.4347,-124.7764 118.2883,-114.4953"/>
+<polygon fill="#000000" stroke="#000000" points="121.28,-116.3446 124.569,-106.2733 115.7172,-112.0953 121.28,-116.3446"/>
+</g>
+<!-- u -->
+<g id="node2" class="node">
+<title>u</title>
+<ellipse fill="#06d6a0" stroke="#000000" cx="226" cy="-234" rx="27" ry="18"/>
+<text text-anchor="middle" x="226" y="-229.8" font-family="Times,serif" font-size="14.00" fill="#000000">u</text>
+</g>
+<!-- q -->
+<g id="node3" class="node">
+<title>q</title>
+<ellipse fill="#ffd166" stroke="#000000" cx="154" cy="-162" rx="27" ry="18"/>
+<text text-anchor="middle" x="154" y="-157.8" font-family="Times,serif" font-size="14.00" fill="#000000">q</text>
+</g>
+<!-- z -->
+<g id="node4" class="node">
+<title>z</title>
+<ellipse fill="#06d6a0" stroke="#000000" cx="154" cy="-234" rx="27" ry="18"/>
+<text text-anchor="middle" x="154" y="-229.8" font-family="Times,serif" font-size="14.00" fill="#000000">z</text>
+</g>
+<!-- z&#45;&gt;x -->
+<g id="edge8" class="edge">
+<title>z-&gt;x</title>
+<path fill="none" stroke="#000000" d="M138.7307,-218.7307C128.803,-208.803 115.6847,-195.6847 104.5637,-184.5637"/>
+<polygon fill="#000000" stroke="#000000" points="106.7933,-181.8436 97.2473,-177.2473 101.8436,-186.7933 106.7933,-181.8436"/>
+</g>
+<!-- z&#45;&gt;q -->
+<g id="edge7" class="edge">
+<title>z-&gt;q</title>
+<path fill="none" stroke="#000000" d="M154,-215.8314C154,-208.131 154,-198.9743 154,-190.4166"/>
+<polygon fill="#000000" stroke="#000000" points="157.5001,-190.4132 154,-180.4133 150.5001,-190.4133 157.5001,-190.4132"/>
+</g>
+<!-- m -->
+<g id="node5" class="node">
+<title>m</title>
+<ellipse fill="#06d6a0" stroke="#000000" cx="82" cy="-234" rx="27" ry="18"/>
+<text text-anchor="middle" x="82" y="-229.8" font-family="Times,serif" font-size="14.00" fill="#000000">m</text>
+</g>
+<!-- m&#45;&gt;x -->
+<g id="edge1" class="edge">
+<title>m-&gt;x</title>
+<path fill="none" stroke="#000000" d="M82,-215.8314C82,-208.131 82,-198.9743 82,-190.4166"/>
+<polygon fill="#000000" stroke="#000000" points="85.5001,-190.4132 82,-180.4133 78.5001,-190.4133 85.5001,-190.4132"/>
+</g>
+<!-- o -->
+<g id="node6" class="node">
+<title>o</title>
+<ellipse fill="#06d6a0" stroke="#000000" cx="298" cy="-234" rx="27" ry="18"/>
+<text text-anchor="middle" x="298" y="-229.8" font-family="Times,serif" font-size="14.00" fill="#000000">o</text>
+</g>
+<!-- w -->
+<g id="node7" class="node">
+<title>w</title>
+<ellipse fill="#ffd166" stroke="#000000" cx="298" cy="-162" rx="27" ry="18"/>
+<text text-anchor="middle" x="298" y="-157.8" font-family="Times,serif" font-size="14.00" fill="#000000">w</text>
+</g>
+<!-- o&#45;&gt;w -->
+<g id="edge9" class="edge">
+<title>o-&gt;w</title>
+<path fill="none" stroke="#000000" d="M298,-215.8314C298,-208.131 298,-198.9743 298,-190.4166"/>
+<polygon fill="#000000" stroke="#000000" points="301.5001,-190.4132 298,-180.4133 294.5001,-190.4133 301.5001,-190.4132"/>
+</g>
+<!-- v&#45;&gt;a -->
+<g id="edge5" class="edge">
+<title>v-&gt;a</title>
+<path fill="none" stroke="#000000" d="M31.6966,-72.2022C33.7976,-64.2406 36.324,-54.6671 38.665,-45.7957"/>
+<polygon fill="#000000" stroke="#000000" points="42.1241,-46.4046 41.2916,-35.8425 35.3558,-44.6185 42.1241,-46.4046"/>
+</g>
+<!-- r -->
+<g id="node11" class="node">
+<title>r</title>
+<ellipse fill="#ffd166" stroke="#000000" cx="137" cy="-18" rx="27" ry="18"/>
+<text text-anchor="middle" x="137" y="-13.8" font-family="Times,serif" font-size="14.00" fill="#000000">r</text>
+</g>
+<!-- s&#45;&gt;r -->
+<g id="edge3" class="edge">
+<title>s-&gt;r</title>
+<path fill="none" stroke="#000000" d="M137,-71.8314C137,-64.131 137,-54.9743 137,-46.4166"/>
+<polygon fill="#000000" stroke="#000000" points="140.5001,-46.4132 137,-36.4133 133.5001,-46.4133 140.5001,-46.4132"/>
+</g>
+</g>
+</svg>
